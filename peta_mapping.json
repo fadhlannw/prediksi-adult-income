@@ -1,0 +1,146 @@
+{
+ "fitur": [
+  "age",
+  "workclass",
+  "fnlwgt",
+  "marital_status",
+  "occupation",
+  "relationship",
+  "race",
+  "sex",
+  "capital_gain",
+  "capital_loss",
+  "native_country",
+  "work_hour_ratio",
+  "education_level"
+ ],
+ "rata_jam_kerja": 40.51907400331168,
+ "fnlwgt_median": 175986.0,
+ "peta": {
+  "workclass": {
+   "Private": 1,
+   "Self-emp-not-inc": 2,
+   "Local-gov": 3,
+   "Unknown": 4,
+   "State-gov": 5,
+   "Self-emp-inc": 6,
+   "Federal-gov": 7,
+   "Without-pay": 8,
+   "Never-worked": 9
+  },
+  "marital_status": {
+   "Married-civ-spouse": 1,
+   "Never-married": 2,
+   "Divorced": 3,
+   "Separated": 4,
+   "Widowed": 5,
+   "Married-spouse-absent": 6,
+   "Married-AF-spouse": 7
+  },
+  "occupation": {
+   "Prof-specialty": 1,
+   "Craft-repair": 2,
+   "Exec-managerial": 3,
+   "Adm-clerical": 4,
+   "Sales": 5,
+   "Other-service": 6,
+   "Machine-op-inspct": 7,
+   "Unknown": 8,
+   "Transport-moving": 9,
+   "Handlers-cleaners": 10,
+   "Farming-fishing": 11,
+   "Tech-support": 12,
+   "Protective-serv": 13,
+   "Priv-house-serv": 14,
+   "Armed-Forces": 15
+  },
+  "relationship": {
+   "Husband": 1,
+   "Not-in-family": 2,
+   "Own-child": 3,
+   "Unmarried": 4,
+   "Wife": 5,
+   "Other-relative": 6
+  },
+  "race": {
+   "White": 1,
+   "Black": 2,
+   "Asian-Pac-Islander": 3,
+   "Amer-Indian-Eskimo": 4,
+   "Other": 5
+  },
+  "sex": {
+   "Female": 0,
+   "Male": 1
+  },
+  "native_country": {
+   "United-States": 1,
+   "Unknown": 2,
+   "Mexico": 3,
+   "Philippines": 4,
+   "Germany": 5,
+   "Canada": 6,
+   "Puerto-Rico": 7,
+   "India": 8,
+   "Cuba": 9,
+   "El-Salvador": 10,
+   "England": 11,
+   "Jamaica": 12,
+   "South": 13,
+   "China": 14,
+   "Italy": 15,
+   "Dominican-Republic": 16,
+   "Vietnam": 17,
+   "Japan": 18,
+   "Colombia": 19,
+   "Poland": 20,
+   "Guatemala": 21,
+   "Taiwan": 22,
+   "Haiti": 23,
+   "Iran": 24,
+   "Portugal": 25,
+   "Greece": 26,
+   "Nicaragua": 27,
+   "France": 28,
+   "Ecuador": 29,
+   "Peru": 30,
+   "Ireland": 31,
+   "Hong-Kong": 32,
+   "Cambodia": 33,
+   "Laos": 34,
+   "Thailand": 35,
+   "Trinidad&Tobago": 36,
+   "Yugoslavia": 37,
+   "Outlying-US(Guam-USVI-etc)": 38,
+   "Honduras": 39,
+   "Hungary": 40,
+   "Scotland": 41,
+   "Netherlands": 42
+  },
+  "education_level": {
+   "Dasar": 1,
+   "Menengah": 2,
+   "Diploma/Sebagian kuliah": 3,
+   "Sarjana": 4,
+   "Pascasarjana": 5
+  }
+ },
+ "rentang": {
+  "age": [
+   17,
+   78
+  ],
+  "capital_gain": [
+   0,
+   99999
+  ],
+  "capital_loss": [
+   0,
+   4356
+  ],
+  "hours_per_week": [
+   1,
+   99
+  ]
+ }
+}
